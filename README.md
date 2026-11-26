@@ -33,7 +33,7 @@ src/
 
 ## 🚀 Getting Started
 
-git clone [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git)
+git clone [https://github.com/abdalrahman-alhabash/to-do-react.git](https://github.com/abdalrahman-alhabash/to-do-react.git)
 
 npm install
 npm run dev
