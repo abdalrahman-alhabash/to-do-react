@@ -36,6 +36,7 @@ src/
 git clone [https://github.com/abdalrahman-alhabash/to-do-react.git](https://github.com/abdalrahman-alhabash/to-do-react.git)
 
 npm install
+
 npm run dev
 
 ## 👨‍💻 Author
