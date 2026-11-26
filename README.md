@@ -1,19 +1,45 @@
-# React + Vite
+# React + TypeScript To-Do App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, type-safe To-Do web application built with **React**, **TypeScript**, and **Vite**, designed with a clean UI, persistent storage, and responsive layout.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Add & Delete Tasks:** Quickly create new tasks and remove individual items or clear all tasks at once.
+- **Inline Editing:** Edit existing tasks directly in place and save changes via the **Save** button or pressing `Enter`.
+- **Completion Toggle & Active Counter:** Mark tasks as completed with visual feedback and track the live count of remaining active tasks.
+- **Task Filtering:** Filter tasks by **All**, **Active**, or **Completed**.
+- **LocalStorage Persistence:** Tasks and theme preferences automatically persist across page reloads.
+- **Light & Dark Theme:** Automatically detects system preference (`prefers-color-scheme`) and saves manual theme selection.
+- **Strict TypeScript Typing:** Uses custom `interface` and union types (`FilterType`, `ThemeType`) with `strict` mode enabled.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- **Frontend:** React, TypeScript
+- **Build Tool:** Vite
+- **Styling:** CSS3
+- **State & Storage:** React Hooks (`useState`, `useEffect`), `localStorage`
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+## 📁 Project Structure
 
-## Expanding the ESLint configuration
+```text
+src/
+├── App.tsx          # Main application state, CRUD/filter handlers, theme & localStorage logic
+├── ToDoForm.tsx     # Form component for adding new tasks
+├── ToDoItem.tsx     # Task list, inline editing, completion toggle, and filter controls
+├── App.css          # Global / app styles
+├── ToDoForm.css     # Form component styles
+└── ToDoItem.css     # Task item and controls styles
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Getting Started
+
+git clone [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git)
+
+npm install
+npm run dev
+
+## 👨‍💻 Author
+
+Abdalrahman Alhabash
+
+GitHub: @abdalrahman-alhabash
