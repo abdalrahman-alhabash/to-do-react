@@ -12,19 +12,14 @@ form {
 }
 .to-do-form{
     display: flex;
-    justify-content: space-around;
     align-items: center;
+    gap: 8px;
     padding: 20px;
-    width: 400px;
-    height: 50px;
-    background-color: #ffffff;
-    border: none;
-    border-radius: 20px;
-
+    width: 100%;
 }
 .to-do-form input{
-    padding-left: 10px;
-    width: 70%;
+    padding-left: 10px;  
+    flex: 1;
     height: 40px;
     font-size: 15px;
     border: none;
@@ -32,13 +27,15 @@ form {
     background-color: #f8fafc;
 }
 .to-do-form button{
-    width: 20%;
+    width: auto;
     height: 40px;
     font-size: 15px;
     border: none;
     border-radius: 10px;
+    white-space: nowrap;
     cursor: pointer;
     background-color: #2563eb;
+    flex-shrink: 0;
 }
 .to-do-form button:active{
     background-color: #1d4ed8;
