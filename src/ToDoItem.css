@@ -1,7 +1,9 @@
 .tasks{
-    width: 500px;
+    /* width: 500px; */
+    width: 100%;
     display: flex;
     justify-content: center;
+    flex-wrap: wrap;
     margin: 25px auto;
     background-color: #ffffff;
     flex-direction: column;
