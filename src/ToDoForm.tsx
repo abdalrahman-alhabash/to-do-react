@@ -14,7 +14,7 @@ const ToDoForm = ({addTask} : ToDoFormProps) => {
     return(
         <div>
         <form  onSubmit={handeldSubmit}>
-            <div className="koko">
+            <div className="to-do-form">
                 <input required type="text" value={input} onChange={(e) => setInput(e.target.value)} placeholder="Add Task" />
                 <button type="submit">Add Task</button>
             </div>

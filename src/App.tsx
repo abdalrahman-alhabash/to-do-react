@@ -35,7 +35,6 @@ function App() {
 
   useEffect(() => {
     localStorage.setItem("todos" , JSON.stringify(todos));
-    console.log(todos);
   } , [todos]);
 
   useEffect(() => {

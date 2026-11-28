@@ -10,7 +10,7 @@ form {
     display: flex;
     justify-content: center;
 }
-.koko{
+.to-do-form{
     display: flex;
     justify-content: space-around;
     align-items: center;
@@ -22,7 +22,7 @@ form {
     border-radius: 20px;
 
 }
-.koko input{
+.to-do-form input{
     padding-left: 10px;
     width: 70%;
     height: 40px;
@@ -31,7 +31,7 @@ form {
     border-radius: 10px;
     background-color: #f8fafc;
 }
-.koko button{
+.to-do-form button{
     width: 20%;
     height: 40px;
     font-size: 15px;
@@ -40,6 +40,6 @@ form {
     cursor: pointer;
     background-color: #2563eb;
 }
-.koko button:active{
+.to-do-form button:active{
     background-color: #1d4ed8;
 }
